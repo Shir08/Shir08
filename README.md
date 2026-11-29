@@ -16,4 +16,4 @@ Email: shirleyjane2003@gmail.com
 
 ## Tools I use
 
-SQL, Excel, Python, R, Power BI, Tableau, Jupyter, Java, OpenCV and GitHub.
+SQL, Excel, Python, R, Power BI, Tableau, Jupyter, OpenCV and GitHub.
